@@ -18,4 +18,3 @@ Append this to fan the work out (only worth it to exercise the parallel workflow
 
 ## Notes
 - Don't over-specify. Opus 4.8 follows instructions literally and the PRDs are already prescriptive; piling on "be careful / handle everything" tends to reduce quality. Point it at the spec and let it execute.
-- Keep a copy of the reference `agent.py` (in git or outside the folder) before deleting it, so you can diff the rebuild against ground truth.
